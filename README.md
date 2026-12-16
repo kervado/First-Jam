@@ -17,3 +17,11 @@ If you run into trouble, help is available in [our forum](https://forum.defold.c
 Happy Defolding!
 
 ---
+
+## Required languages
+
+Support **English (en-US)** and **German (de-DE)** throughout the game, including
+tutorials, menus, errors, purchase names and descriptions. Keep any additional
+languages the game already supports. Check new player-facing text in both languages.
+This is a requirement for future changes, not a statement of current translation coverage.
+
