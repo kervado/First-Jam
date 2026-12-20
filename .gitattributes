@@ -40,3 +40,5 @@
 *.render_script linguist-language=Lua
 *.script linguist-language=Lua
 *.gui_script linguist-language=Lua
+
+Videos/**/*.mp4 filter=lfs diff=lfs merge=lfs -text

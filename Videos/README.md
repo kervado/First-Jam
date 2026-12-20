@@ -23,6 +23,12 @@ Videos/
 - Run `bash Videos/ad/render.sh` from the repository root. The script resolves paths from its own directory and renders the documented variants locally. Each game can use its own tools.
 - Keep finished MP4s with the source. Exclude temporary frames, dependencies, draft exports and caches. Preserve existing work when revising an ad.
 
+## Git LFS
+
+Install Git LFS and run `git lfs install` once on each machine before adding videos. The root `.gitattributes` tracks `Videos/**/*.mp4` in LFS. Source files and documentation stay in regular Git.
+
+After staging a video, check that `git lfs ls-files` lists it before committing. If a checkout contains text pointers, run `git lfs pull` to download the videos.
+
 ## Delivery
 
 The shared Kervado mobile workflow ignores the root `Videos/` tree when selecting builds, store updates and playable checks. No version bump is needed for a video change. Other paths in the same push retain their usual behavior. Video generators run locally.
